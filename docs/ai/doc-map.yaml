@@ -1,0 +1,39 @@
+version: 1
+updated: 2026-06-09
+entrypoints:
+  - path: AGENTS.md
+    purpose: 仓库协作规则、工作流约束和本地工具约定
+  - path: docs/INDEX.md
+    purpose: 文档总入口
+  - path: docs/domain/术语词典.md
+    purpose: 术语标准来源
+directories:
+  docs/brainstorms:
+    purpose: 需求澄清和方案探索
+    status: reserved
+  docs/plans:
+    purpose: 实施计划
+    status: reserved
+  docs/solutions:
+    purpose: 复盘沉淀和可复用经验
+    status: reserved
+  docs/decisions:
+    purpose: 架构和技术决策
+    status: active
+  docs/domain:
+    purpose: 领域术语和指标口径
+    status: active
+  docs/ai:
+    purpose: Agent 文档导航元数据
+    status: active
+documents:
+  - path: docs/decisions/cycling-agent-eino-technical-design.md
+    type: technical_design
+    topic: cycling_agent_eino
+    status: draft
+    summary: CloudWeGo Eino 驱动的骑行训练分析 Agent 技术方案。
+  - path: docs/domain/术语词典.md
+    type: glossary
+    topic: domain_terms
+    status: draft
+    summary: ftpbuilder 的业务、训练指标和 Agent 术语标准。
